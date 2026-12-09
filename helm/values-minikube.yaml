@@ -14,7 +14,7 @@ backend:
   image:
     repository: ghcr.io/dimahorinyuk/taskmanager-backend
     pullPolicy: IfNotPresent
-    tag: "v3"
+    tag: "v2"
   service:
     type: ClusterIP
     port: 8000
