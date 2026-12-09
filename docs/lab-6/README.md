@@ -62,3 +62,4 @@ Git (github.com/dhorinyuk/devops-task-manager)
    kubectl argo rollouts status devops-task-manager-backend -n devops-task-manager
    ```
 5. Пройдіть повний сценарій демонстрації з файлу [DEMO.md](DEMO.md).
+6. Фактичні результати LIVE-перевірки в Minikube зафіксовано у [LIVE-TEST-REPORT.md](LIVE-TEST-REPORT.md).

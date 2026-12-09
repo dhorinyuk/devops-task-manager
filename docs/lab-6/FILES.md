@@ -24,6 +24,7 @@
 - `docs/lab-6/DEMO.md` — покроковий сценарій живої демонстрації викладачу.
 - `docs/lab-6/COMMANDS.md` — довідник усіх команд.
 - `docs/lab-6/QUESTIONS.md` — відповіді на 20+ можливих запитань викладача.
+- `docs/lab-6/LIVE-TEST-REPORT.md` — звіт про фактичну LIVE-перевірку в Minikube.
 
 ---
 
