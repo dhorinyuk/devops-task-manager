@@ -7,6 +7,11 @@ mascot: "harbuz"
 # Налаштування Backend
 backend:
   replicaCount: 1
+  # Progressive Delivery через Argo Rollouts (вимкнено за замовчуванням для сумісності з Lab 4/5)
+  rollout:
+    enabled: false
+    autoPromotionEnabled: false
+    scaleDownDelaySeconds: 30
   image:
     repository: ghcr.io/dimahorinyuk/taskmanager-backend
     pullPolicy: IfNotPresent

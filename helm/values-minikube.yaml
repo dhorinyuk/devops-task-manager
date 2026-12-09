@@ -4,13 +4,17 @@
 # Обов'язкова мітка лабораторної роботи (латиницею для валідації K8s)
 mascot: "harbuz"
 
-# Backend сервіс
+# Backend сервіс (Argo Rollouts Blue-Green для Lab 6)
 backend:
-  replicaCount: 1
+  replicaCount: 4
+  rollout:
+    enabled: true
+    autoPromotionEnabled: false
+    scaleDownDelaySeconds: 30
   image:
     repository: ghcr.io/dimahorinyuk/taskmanager-backend
     pullPolicy: IfNotPresent
-    tag: "1.2.0"
+    tag: "v1"
   service:
     type: ClusterIP
     port: 8000

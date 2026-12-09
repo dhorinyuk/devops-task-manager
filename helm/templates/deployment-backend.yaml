@@ -1,4 +1,5 @@
 # DVO-L4-3C8B52
+{{- if not .Values.backend.rollout.enabled }}
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -73,3 +74,4 @@ spec:
             initialDelaySeconds: {{ .Values.backend.probes.readiness.initialDelaySeconds }}
             periodSeconds: {{ .Values.backend.probes.readiness.periodSeconds }}
             timeoutSeconds: {{ .Values.backend.probes.readiness.timeoutSeconds }}
+{{- end }}
